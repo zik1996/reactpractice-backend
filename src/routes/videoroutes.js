@@ -8,6 +8,7 @@ const {
     deleteVideo
 } = require("../controllers/videoController");
 
+// This is all Videos routes
 router.get("/", getVideos);
 router.get("/:id", getVideo);
 router.post("/", addVideo);
