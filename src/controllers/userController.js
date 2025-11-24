@@ -15,7 +15,7 @@ exports.addUser = async (req, res) => {
         const { UserId, UserName, Password, Email, Mobile } = req.body;
 
         const newUser = {
-            UserId: Number(UserId),
+            UserId,
             UserName,
             Password,
             Email,
